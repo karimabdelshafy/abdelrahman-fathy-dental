@@ -35,7 +35,7 @@ body{overflow-x:clip;position:relative}
 body{
   margin:0; font-family:"Cairo",system-ui,sans-serif; background:var(--bg); color:var(--ink);
   line-height:1.75; overflow-x:hidden;
-  padding-bottom:calc(144px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  padding-bottom:calc(104px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
 }
 @media(min-width:900px){ body{padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))} }
 img{max-width:100%;display:block}
@@ -334,25 +334,25 @@ footer .tags{font-weight:800;color:var(--brand)}
 /* sticky mobile bar */
 .mobile-bar{
   /* floating clear of the host's bottom badge strip, so it never sits on the WhatsApp button */
-  position:fixed;inset-inline:10px;z-index:50;
-  bottom:calc(46px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  position:fixed;inset-inline:18px;z-index:50;
+  bottom:calc(40px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
   background:color-mix(in srgb, var(--surface) 94%, transparent);
-  backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;
-  box-shadow:0 16px 36px rgba(52,15,69,.28);
-  display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:9px;
-  padding:9px;
+  backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 10px 24px rgba(52,15,69,.24);
+  display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;
+  padding:6px;
 }
 .mobile-bar a{
-  display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;
-  font-weight:900;border-radius:14px;padding:12px 6px;font-size:.98rem;min-height:48px;
+  display:flex;align-items:center;justify-content:center;gap:5px;text-decoration:none;
+  font-weight:900;border-radius:11px;padding:6px 4px;font-size:.87rem;min-height:38px;line-height:1.3;
 }
-.mobile-bar svg{width:19px;height:19px;fill:currentColor}
+.mobile-bar svg{width:16px;height:16px;fill:currentColor}
 .mb-wa{background:linear-gradient(135deg,#25c05e,var(--wa2));color:#fff}
 .mb-call{background:var(--surface2);color:var(--ink)}
 .mb-book{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3d2a05}
 @media(min-width:900px){ .mobile-bar{display:none} }
 .toast{
-  position:fixed;bottom:calc(156px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  position:fixed;bottom:calc(112px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
   inset-inline:0;margin-inline:auto;width:max-content;max-width:90vw;z-index:70;
   background:var(--deep);color:#fff;font-weight:900;padding:12px 22px;border-radius:999px;
   box-shadow:0 16px 36px rgba(0,0,0,.35);opacity:0;transform:translateY(14px);
